@@ -131,30 +131,6 @@ Until RS starts, at the latest by the end of your 24th year
 
 - Register for an event: [events.sparc-cyberdefence.ch](https://events.sparc-cyberdefence.ch)
 
-### Before recruitment
-
-#### Join SPARC and attend the orientation day
-
-Not in SPARC yet? Register online for an onboarding event, go in person and start with courses 1010 and 2010. The orientation day is compulsory for men and voluntary for women. Recruitment follows and takes 2 days.
-
-- [Read about SPARC ![](assets/icons/arrow-right.svg)](/sparc/)
-
-##### By when
-
-Until your recruitment
-
-##### You need
-
-- Valid ID or passport (no driving licence)
-- Your AHV number
-- A laptop and a smartphone
-- For recruitment: the documents your cantonal military authority sends you
-
-##### Where
-
-- Register for a SPARC event: [events.sparc-cyberdefence.ch](https://events.sparc-cyberdefence.ch)
-- Recruitment information: [armee.ch/de/rekrutierung](https://www.armee.ch/de/rekrutierung)
-
 ### Recruited
 
 #### Use the time until RS for SPARC
