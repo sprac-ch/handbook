@@ -13,7 +13,7 @@ const siteUrl = () => __SITE_URL__;
 
 const OG_IMAGE = { path: '/assets/social/og-image.png', width: 1200, height: 630 };
 const LOGO_PATH = '/assets/logos/sparc-community-patch-512.png';
-/** The community's own git instance, next to the GitHub repository. */
+/** The community's own git instance. */
 const FORGEJO_URL = 'https://git.spr4c.ch/sprac-community';
 
 /** Robots meta for every indexable page: allow large image previews and full-length snippets in search and AI answers. */

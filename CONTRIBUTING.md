@@ -64,7 +64,7 @@ npm run build
 
 ## Content
 
-The site is English only. All visible content lives in page specific Markdown files in `content/`, one per page, plus `content/site.md` for the navbar, footer and disclaimer. The paths of the icons and logos a page shows are written in the same file, so text and assets are changed in one place. The format is explained in [docs/CONTENT.md](docs/CONTENT.md). Each page has an "Edit this page" button that opens its Markdown file on the `dev` branch.
+The site is English only. All visible content lives in page specific Markdown files in `content/`, one per page, plus `content/site.md` for the navbar, footer and disclaimer. The paths of the icons and logos a page shows are written in the same file, so text and assets are changed in one place. The format is explained in [docs/CONTENT.md](docs/CONTENT.md). Each page has an "Edit this page" button that opens its Markdown file on the `main` branch.
 
 If you change how a content file is structured (a new section, a new kind of list, a new page), update [docs/CONTENT.md](docs/CONTENT.md) in the same pull request, so the format described there always matches what the code reads.
 

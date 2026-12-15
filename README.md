@@ -28,7 +28,7 @@ This is a **community-driven project maintained by the SPARC Community** to prov
 ## Quick start
 
 ```bash
-git clone https://github.com/sprac-ch/handbook.git
+git clone https://git.spr4c.ch/sprac-community/handbook.git
 cd handbook
 npm ci
 npm run dev
@@ -68,7 +68,7 @@ docs/             architecture notes and the content format
 
 ## Contributing
 
-Issues and pull requests are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) first. Report problems on the [issue tracker](https://github.com/sprac-ch/handbook/issues).
+Issues and pull requests are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) first. Report problems on the [issue tracker](https://git.spr4c.ch/sprac-community/handbook/issues).
 
 ## Acknowledgements
 
@@ -77,7 +77,7 @@ Issues and pull requests are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) fi
 ## Contact
 
 - **Threema:** [Join the Community (requires a SPARC Threema ID)](https://threema.id/87YD3CY3?text=Hello%20There,%0AI%20would%20like%20to%20join%20the%20SPARC%20Community!%20I%20herby%20accept%20the%20Community%20rules,%20which%20is%20the%20SPARC%20Code%20of%20Conduct%2E%0ACheers%0A%3Cyour%20hackername,%20and%20questions%20if%20any%3E) | [General Inquiries](https://threema.id/87YD3CY3) | [Contact Maintainer](https://threema.id/P4MM574Y)
-- **GitHub:** bugs and content suggestions go on the [issue tracker](https://git.spr4c.ch/sprac-community/handbook/issues).
+- **Forgejo:** bugs and content suggestions go on the [issue tracker](https://git.spr4c.ch/sprac-community/handbook/issues).
 
 ## License
 

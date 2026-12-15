@@ -18,7 +18,7 @@ All text of the site, and the paths of the icons and logos it shows, live in Mar
 
 A page's file is named after its URL: `/sparc/` reads `content/sparc.md`, the homepage reads `content/home.md`.
 
-Every file starts with a front matter block between two `---` lines (`title:`, `description:`, ...). GitHub reads it as YAML, so a value that contains a colon followed by a space must be put in double quotes, for example `description: "SPARC explained: what it is"`. Without the quotes GitHub shows "Error in user YAML" above the file (the site itself would still build).
+Every file starts with a front matter block between two `---` lines (`title:`, `description:`, ...). Forgejo reads it as YAML, so a value that contains a colon followed by a space must be put in double quotes, for example `description: "SPARC explained: what it is"`. Without the quotes Forgejo shows "Error in user YAML" above the file (the site itself would still build).
 
 ## Writing rules
 
@@ -158,6 +158,6 @@ The letter groups are made from the first letter of each term, so you never writ
 
 The sitemap, the title in search results and the pre-rendered HTML file come from steps 1 and 2.
 
-## Editing on GitHub
+## Editing on Forgejo
 
-The "Edit this page" button on a page opens its Markdown file on the `dev` branch. Do not commit there: follow the workflow in [CONTRIBUTING.md](../CONTRIBUTING.md) and open a pull request.
+The "Edit this page" button on a page opens its Markdown file on the `main` branch. Do not commit there: follow the workflow in [CONTRIBUTING.md](../CONTRIBUTING.md) and open a pull request.

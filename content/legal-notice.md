@@ -22,7 +22,7 @@ SPRAC Handbook (spr4c.ch) is a non-commercial, open-source community project mad
 ## Contact
 
 - **Email:** [contact@spr4c.ch](mailto:contact@spr4c.ch)
-- **Repository:** [GitHub](https://github.com/sprac-ch/handbook)
+- **Repository:** [Forgejo](https://git.spr4c.ch/sprac-community/handbook)
 
 For questions, corrections or legal requests, email vo1n. If you spot a mistake in the content, you can also open an issue in the repository.
 

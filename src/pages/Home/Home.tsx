@@ -6,7 +6,7 @@ import { ContributeItem } from '@/components/ui/ContributeItem';
 import { ProgramCard } from '@/components/ui/ProgramCard';
 import { getHome } from '@/content/home';
 
-/** Homepage: hero, the three programs, contribute on GitHub. Desktop 1440, iPad 834, iPhone 393. Content: content/home.md. */
+/** Homepage: hero, the three programs, contribute on Forgejo. Desktop 1440, iPad 834, iPhone 393. Content: content/home.md. */
 export function Home() {
     const { title, intro, buttons, programs, contribute } = getHome();
 

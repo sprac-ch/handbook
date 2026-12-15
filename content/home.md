@@ -59,14 +59,14 @@ Cyber Bataillon 42, the militia unit doing real cyber defence for Kommando Cyber
 
 ## Built by students. Improved by you.
 
-The handbook is open source on GitHub. Read CONTRIBUTING.md for contribution guidelines.
+The handbook is open source on our own Forgejo instance. Read CONTRIBUTING.md for contribution guidelines.
 
 `$ git checkout -b fix/your-fix`
 
-- [Contribute on GitHub ![](assets/icons/github-logo.svg)](https://github.com/sprac-ch/handbook)
-- [Open an issue ![](assets/icons/arrow-up-right.svg)](https://github.com/sprac-ch/handbook/issues)
+- [Contribute on Forgejo ![](assets/icons/code.svg)](https://git.spr4c.ch/sprac-community/handbook)
+- [Open an issue ![](assets/icons/arrow-up-right.svg)](https://git.spr4c.ch/sprac-community/handbook/issues)
 
-> Privacy first: do not open issues or comment with a GitHub account that shows your real name or other personal info. Use a separate account, for example with your SPARC hackername.
+> Privacy first: do not open issues or comment with a Forgejo account that shows your real name or other personal info. Use a separate account, for example with your SPARC hackername.
 
 ### Add content
 

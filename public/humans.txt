@@ -7,7 +7,7 @@ From: Switzerland
 Name: SPRAC Handbook
 About: Unofficial, non-commercial knowledge base on SPARC, the Cyber Lehrgang and Cyber Bataillon 42, made by students from the SPARC community.
 Not affiliated with SPARC, the Swiss Armed Forces or the Kommando Cyber.
-Source: https://github.com/sprac-ch/handbook/
+Source: https://git.spr4c.ch/sprac-community/handbook/
 
 /* SITE */
 Last update: 2026/10/30

@@ -40,7 +40,7 @@ An unofficial knowledge base on SPARC, the Cyber Lehrgang and Cyber Bataillon 42
 
 ### Resources
 
-- [Contribute on GitHub](https://github.com/sprac-ch/handbook)
+- [Contribute on Forgejo](https://git.spr4c.ch/sprac-community/handbook)
 
 ### Official sites
 

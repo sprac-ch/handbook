@@ -51,9 +51,9 @@ If you email us, we process your email address, the name or pseudonym you use an
 
 ## Contributing in the repository
 
-Code and content live in a public repository on [GitHub](https://github.com/sprac-ch/handbook). Issues, comments and suggested changes fall under that platform's own terms and privacy policy. The platform operator is responsible for your account data.
+Code and content live in a public repository on our own Forgejo instance ([git.spr4c.ch](https://git.spr4c.ch/sprac-community/handbook)). Issues, comments and suggested changes are stored there. The instance is operated by the SPARC community.
 
-Your username and contributions are publicly visible and can remain part of the project history. You can edit or delete your own comments on the platform. **Please do not use your private GitHub account for this. Use a separate account, for example under your SPARC alias.**
+Your username and contributions are publicly visible and can remain part of the project history. You can edit or delete your own comments on the platform. **Please do not use your private account for this. Use a separate account, for example under your SPARC alias.**
 
 ## What we do not do
 

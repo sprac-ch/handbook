@@ -170,7 +170,7 @@ function Section({ section }: { section: SectionContent }) {
 
 type ProgramPageViewProps = {
     page: ProgramPage;
-    /** Name of the page's file in content/ (without .md): the "Edit this page" button opens it on GitHub. */
+    /** Name of the page's file in content/ (without .md): the "Edit this page" button opens it on Forgejo. */
     contentFile: string;
 };
 
