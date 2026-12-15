@@ -81,7 +81,7 @@ SPARC, the Cyber Lehrgang and Cyber Bataillon 42 share one frame and are read by
 | `tiles`        | `###` tiles: an icon, then a sentence                                                                               |
 | `requirements` | `###` checklists (a list) shown side by side, then `###` tiles                                                      |
 | `checklists`   | `###` checklists (a list) shown side by side                                                                        |
-| `levels`       | One `###` per card, with a sentence and a table `Code \| Name \| What it covers`                                     |
+| `levels`       | One `###` per card, with a sentence and a table `Code \| Name` (an optional third column `What it covers` adds a short description)                                     |
 | `steps`        | A numbered list (the first line of a step is its title, the indented line below is its text), then `###` tiles      |
 | `rules`        | A list in the same form as the steps                                                                                |
 | `yesno`        | Two `###` parts with a list each: "You get", then "You do not get"                                                  |

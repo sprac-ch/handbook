@@ -72,36 +72,41 @@ Source: sparc-cyberdefence.ch · Last verified 31 Oct 2026
 
 IT basics you need for everything after.
 
-| Code | Course | What it covers |
-| --- | --- | --- |
-| 1010 | Discover the Cyber World | Use the platform, know the SPARC and military cyber path, recognise common threats and protect yourself. |
-| 2010 | Basic Skills of a Cyber Warrior | Problem solving, learning technique, critical thinking, ethics and SMART goals. |
-| 2020 | Coding Basics in Python | Variables, conditions, loops, functions, recursion, classes and inheritance. |
-| 2040 | Network Engineering Basics | OSI and TCP/IP, Wireshark, switching, routing, firewalls, DNS, DHCP, SSH and encryption. |
-| 2050 | Linux Engineering Basics | Command line, users and permissions, packages, network setup, processes and services. |
-| 2060 | Windows Engineering Basics | Windows client and server, Active Directory, group policies, LDAP, Kerberos and PowerShell. |
-| 2070 | Web Technologies Basics | HTML, CSS, JavaScript, HTTP and HTTPS, REST APIs, SQL, backend and cookie authentication. |
+| Code | Course |
+| --- | --- |
+| 1010 | Discover the Cyber World |
+| 2010 | Basic Skills of a Cyber Warrior |
+| 2020 | Coding Basics in Python |
+| 2040 | Network Engineering Basics |
+| 2050 | Linux Engineering Basics |
+| 2060 | Windows Engineering Basics |
+| 2070 | Web Technologies Basics |
 
 ### Defender
 
 The core concepts of cyber security and a defender’s skills.
 
-| Code | Course | What it covers |
-| --- | --- | --- |
-| 3010 | Security Basics, Frameworks, Blue Team | Core security concepts and defender skills. Courses 3010, 3011 and 3020. |
-| 3080 | Open Source Intelligence and Operations | Finding and using open source intelligence. |
-| 3140 | Network, Linux, Windows or Web Security | Specialise in one technology area. Courses 3140 to 3170. |
+| Code | Course |
+| --- | --- |
+| 3010 | Security Basics |
+| 3011 | Security Frameworks |
+| 3020 | Blue Team Fundamentals |
+| 3080 | Open Source Intelligence and Operations |
+| 3140 | Network Security |
+| 3150 | Linux Security |
+| 3160 | Windows Security |
+| 3170 | Web Security |
 
 ### Operator
 
 Both levels combined, in depth, in one role you choose.
 
-| Code | Course | What it covers |
-| --- | --- | --- |
-| 4010 | Cyber Defence | Blue team: protect and defend systems. |
-| 4020 | Offensive Operations | Red team: attack to find weaknesses. |
-| 4030 | Digital Forensics and Incident Response | Investigate incidents and find out what happened. |
-| 4040 | Cyber Threat Intelligence | Track and analyse threat actors. |
+| Code | Course |
+| --- | --- |
+| 4010 | Cyber Defence |
+| 4020 | Offensive Operations |
+| 4030 | Digital Forensics and Incident Response |
+| 4040 | Cyber Threat Intelligence |
 
 ## How it works
 

@@ -91,7 +91,7 @@ function readSection(kind: SectionKind, section: Section, file: string): Program
                 levels: section.sections.map((level) => ({
                     title: level.title,
                     text: bodyOf(level).join(' '),
-                    courses: at(tables(level), 0, file, `the course table of "${level.title}"`).rows.map(([code, name, description]) => ({ code, name, description })),
+                    courses: at(tables(level), 0, file, `the course table of "${level.title}"`).rows.map(([code, name, description = '']) => ({ code, name, description })),
                 })),
             };
         case 'steps':
