@@ -78,7 +78,7 @@ export type IconName =
     | 'medal-military'
     | 'binary'
     // Social & contact
-    | 'github-logo'
+    | 'forgejo-logo'
     | 'discord-logo'
     | 'linkedin-logo'
     | 'instagram-logo'

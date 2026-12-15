@@ -63,7 +63,7 @@ The handbook is open source on our own Forgejo instance. Read CONTRIBUTING.md fo
 
 `$ git checkout -b fix/your-fix`
 
-- [Contribute on Forgejo ![](assets/icons/code.svg)](https://git.spr4c.ch/sprac-community/handbook)
+- [Contribute on Forgejo ![](assets/icons/forgejo-logo.svg)](https://git.spr4c.ch/sprac-community/handbook)
 - [Open an issue ![](assets/icons/arrow-up-right.svg)](https://git.spr4c.ch/sprac-community/handbook/issues)
 
 > Privacy first: do not open issues or comment with a Forgejo account that shows your real name or other personal info. Use a separate account, for example with your SPARC hackername.
