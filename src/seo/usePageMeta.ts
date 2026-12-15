@@ -27,7 +27,7 @@ function setNoIndex(noIndex: boolean) {
 }
 
 /**
- * Keeps title, description and canonical in sync during client-side navigation.
+ * Keeps the tab title (always the site name), description and canonical in sync during client-side navigation.
  * The full head (Open Graph, JSON-LD) is written into each page's HTML at build time.
  */
 export function usePageMeta(page: Page | 'notFound') {
@@ -35,14 +35,14 @@ export function usePageMeta(page: Page | 'notFound') {
         const site = getSiteMeta();
 
         if (page === 'notFound') {
-            document.title = `${site.notFoundTitle} · ${site.siteName}`;
+            document.title = site.siteName;
             setCanonical(null);
             setNoIndex(true);
             return;
         }
 
         const meta = getPageMeta(site, page);
-        document.title = meta.title;
+        document.title = site.siteName;
         setDescription(meta.description);
         setCanonical(meta.url);
         setNoIndex(false);

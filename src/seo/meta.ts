@@ -141,7 +141,7 @@ export function pageGraph(page: Page, read: ReadContent): GraphNode[] {
 /** Everything that differs per page inside <head>. */
 export function renderHeadTags(site: SiteMeta, meta: PageMeta, extra: GraphNode[] = []): string {
     const tags = [
-        `<title>${escape(meta.title)}</title>`,
+        `<title>${escape(site.siteName)}</title>`,
         `<meta name="description" content="${escape(meta.description)}" />`,
         `<meta name="robots" content="${ROBOTS_INDEX}" />`,
         `<link rel="canonical" href="${meta.url}" />`,
