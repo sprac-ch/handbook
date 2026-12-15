@@ -79,9 +79,8 @@ The handbook does not embed videos, maps or social media plugins. It only contai
 
 ## Who receives your data?
 
-- **Hosting provider** (GitHub Pages): delivers the site and stores IP addresses. See their [Privacy Policy](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection).
+- **Hosting** (private server operated by the SPARC community): delivers the site and stores IP addresses. No external hosting provider is involved.
 - **Email provider** (Proton AG, Switzerland): stores and transmits our emails, on our behalf and bound by contract.
-- **Repository platform** (GitHub Inc.): only if you contribute there yourself, under its own responsibility.
 - **Authorities and courts**, if we are legally obliged to disclose data.
 
 ## Disclosure abroad
@@ -90,9 +89,7 @@ We aim to process personal data in Switzerland. Some providers may also process 
 
 | State | Service | Basis |
 | --- | --- | --- |
-| USA | Hosted by GitHub Pages (part of GitHub Inc.) | Swiss-U.S. Data Privacy Framework and standard contractual clauses |
 | Switzerland | Email (Proton AG) | Switzerland: no disclosure abroad |
-| USA | GitHub Inc., only if you contribute there yourself | Swiss-U.S. Data Privacy Framework and standard contractual clauses |
 
 We only disclose personal data to states without adequate protection on the basis of suitable safeguards, in particular standard contractual clauses, or a statutory exception. You can request a copy of these safeguards from us.
 

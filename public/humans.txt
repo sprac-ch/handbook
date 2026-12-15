@@ -14,6 +14,6 @@ Last update: 2026/10/30
 Languages: English
 Standards: HTML5, CSS3, TypeScript
 Components: React, Vite, Tailwind CSS
-Hosting: GitHub Pages (US Based)
+Hosting: Private server operated by the SPARC community
 Icons: Phosphor Icons (MIT)
 Fonts: Geist, Geist Mono, Space Grotesk (SIL Open Font License 1.1)
